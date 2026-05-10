@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shirt Business HQ | Mission Control</title>
+    <link rel="stylesheet" href="shirt-studio.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <div class="logo">SHIRT STUDIO</div>
+        <a href="#" class="nav-item active">Dashboard</a>
+        <a href="https://www.canva.com" target="_blank" class="nav-item">Design Suite</a>
+        <a href="https://printful.com" target="_blank" class="nav-item">Manufacturing</a>
+        <a href="#" class="nav-item">Sales & Data</a>
+        <a href="#" class="nav-item">Settings</a>
+
+        <div class="mode-toggle">
+            <span style="font-size: 0.8rem; font-weight: 600;">FULL MODE</span>
+            <label class="switch">
+                <input type="checkbox" id="full-mode-toggle">
+                <span class="slider"></span>
+            </label>
+        </div>
+
+        <button id="system-override" class="button secondary" style="margin-top: 15px; font-size: 0.75rem; border-color: var(--error); color: var(--error);">
+            ⚠️ System Override
+        </button>
+    </nav>
+
+    <main>
+        <header>
+            <div>
+                <h1>Mission Control</h1>
+                <p style="color: var(--text-muted); margin: 4px 0 0;">Unified command center for your apparel empire.</p>
+            </div>
+            <div class="status-bar">
+                <div class="status-pill">
+                    <div class="status-dot"></div>
+                    OpenClaw: Online
+                </div>
+                <div class="status-pill">
+                    <div class="status-dot"></div>
+                    Aion Gateway: Online
+                </div>
+            </div>
+        </header>
+
+        <div class="grid">
+            <!-- Section 1: Design -->
+            <section class="card">
+                <h3>1. Design & Ideation</h3>
+                <p>Create stunning visuals for shirts, hoodies, and accessories.</p>
+                <div style="display: flex; flex-direction: column; gap: 10px;">
+                    <a href="https://www.canva.com" target="_blank" class="button">Open Canva</a>
+                    <a href="https://www.kittl.com" target="_blank" class="button secondary">Open Kittl</a>
+                    <a href="https://www.photopea.com" target="_blank" class="button secondary">Photopea (PS Alt)</a>
+                </div>
+            </section>
+
+            <!-- Section 2: Production -->
+            <section class="card">
+                <h3>2. Print-on-Demand</h3>
+                <p>Manage products, variants, and automated fulfillment.</p>
+                <div style="display: flex; flex-direction: column; gap: 10px;">
+                    <a href="https://www.printful.com/design-maker" target="_blank" class="button">Printful Designer</a>
+                    <a href="https://printify.com/product-creator/" target="_blank" class="button secondary">Printify Creator</a>
+                    <a href="https://www.gelato.com/" target="_blank" class="button secondary">Gelato Global</a>
+                </div>
+            </section>
+
+            <!-- Section 3: Distribution -->
+            <section class="card">
+                <h3>3. Store Connection</h3>
+                <p>Sync your designs to Shopify, Etsy, or WooCommerce.</p>
+                <div style="display: flex; flex-direction: column; gap: 10px;">
+                    <a href="https://www.printful.com/integrations" target="_blank" class="button">Sync Integrations</a>
+                    <a href="https://printify.com/integrations/" target="_blank" class="button secondary">Platform Guides</a>
+                </div>
+            </section>
+
+            <!-- Advanced Section: 3D Rendering (FULL MODE ONLY) -->
+            <section class="card advanced">
+                <div style="display: flex; justify-content: space-between; align-items: start;">
+                    <h3>4. 3D Studio</h3>
+                    <span class="advanced-badge">FULL</span>
+                </div>
+                <p>Advanced Blender automation for premium mockups and physics-based renders.</p>
+                <div style="display: flex; flex-direction: column; gap: 10px;">
+                    <button id="launch-blender" class="button">Launch Blender (Applications)</button>
+                    
+                    <div class="spells-grid">
+                        <div class="spell-card" onclick="alert('Casting Spell: Realistic Cotton Tee...')">
+                            👕 <span>Realistic Tee</span>
+                        </div>
+                        <div class="spell-card" onclick="alert('Casting Spell: Heavy Hoodie Mockup...')">
+                            🧥 <span>Heavy Hoodie</span>
+                        </div>
+                        <div class="spell-card" onclick="alert('Casting Spell: Oversized Fit...')">
+                            🎽 <span>Oversized</span>
+                        </div>
+                        <div class="spell-card" onclick="alert('Casting Spell: Model Walk Animation...')">
+                            🚶 <span>Model Walk</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Advanced Section: AI Automation (FULL MODE ONLY) -->
+            <section class="card advanced">
+                <div style="display: flex; justify-content: space-between; align-items: start;">
+                    <h3>5. Swarm Manager</h3>
+                    <span class="advanced-badge">FULL</span>
+                </div>
+                <p>Coordinate multiple AI agents for mass design generation and SEO research.</p>
+                <div style="display: flex; flex-direction: column; gap: 10px;">
+                    <button id="start-swarm" class="button">Initialize Swarm</button>
+                    
+                    <div class="terminal-window" id="swarm-log">
+                        <div class="log-entry"><span class="log-time">[10:45:01]</span> <span class="log-prefix">SYSTEM</span> Swarm Manager standby...</div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <div class="ai-pane">
+        <div class="chat-header">
+            AI COMMAND CENTER
+        </div>
+        <div class="chat-messages" id="chat-messages">
+            <!-- Messages will appear here -->
+        </div>
+        <div class="chat-input">
+            <input type="text" id="chat-input" placeholder="Type a command (e.g. 'check status')...">
+        </div>
+        <div style="padding: 0 20px 20px;">
+            <button id="check-api-health" class="button secondary" style="font-size: 0.75rem; background: rgba(34, 197, 94, 0.1); border-color: var(--good); color: var(--good);">
+                🔍 Check API Health
+            </button>
+        </div>
+    </div>
+
+    <script src="shirt-studio.js"></script>
+</body>
+</html>

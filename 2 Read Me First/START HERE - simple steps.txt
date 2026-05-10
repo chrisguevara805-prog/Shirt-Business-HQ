@@ -1,0 +1,23 @@
+SHIRT + HOODIE BUSINESS STARTER STEPS
+
+1. Make your design in Canva, Kittl, Adobe Express, Photopea, or Blender.
+2. Export as a transparent PNG when possible. A common starter size is 4500 x 5400 pixels, but always check the product's file guidelines.
+3. Open Printful Design Maker or Printify Product Creator.
+4. Pick a shirt or hoodie, upload the PNG, place it on the product, and save the product template.
+5. Download mockups and put them in Documents > Shirt Business > 02 Mockups for Website.
+6. Connect Printful or Printify to your website using the Website Connection folder.
+7. Publish one simple product first. Do not start with 100 products. Start clean, test one, then improve.
+8. Do not use Nike, Disney, anime, sports team, celebrity, or copyrighted logos/images unless you own the rights.
+9. Best first products: black t-shirt, white t-shirt, black hoodie, cream hoodie.
+10. If you can afford it later, order one sample before advertising hard.
+
+FREE BUT HONEST:
+- Printful, Printify, and Gelato are free/start-free to create products.
+- You usually pay for production and shipping when an order is fulfilled.
+- Your website platform or payment processor may have its own fees.
+- For now, the best free move is: design, mockup, product page, then connect your website.
+
+BLENDER:
+- Downloaded and verified file: Downloads > Shirt Business Setup > blender-5.1.1-macos-arm64.dmg
+- I need your explicit final confirmation before I install Blender into Applications.
+- Say: yes install Blender
